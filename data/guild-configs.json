@@ -1,0 +1,31 @@
+{
+  "971473469533470760": {
+    "welcomeChannelId": "971473470363947008",
+    "leaveChannelId": "971473470363947015",
+    "autoRoleId": "971473469629943857",
+    "modLogChannelId": "971473470363947010",
+    "minAccountAgeDays": 0,
+    "automod": {
+      "enabled": false,
+      "blockInvites": true,
+      "maxMentions": 5,
+      "spamLimit": 5,
+      "spamWindowSeconds": 6,
+      "bannedWords": [
+        "h"
+      ]
+    },
+    "triggers": [
+      {
+        "keyword": "<@500658624109084682>",
+        "response": "6u",
+        "matchType": "contains"
+      },
+      {
+        "keyword": "heloo",
+        "response": "hello",
+        "matchType": "contains"
+      }
+    ]
+  }
+}

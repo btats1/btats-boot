@@ -1,0 +1,27 @@
+{
+  "name": "btats-bot",
+  "version": "1.0.0",
+  "description": "BtAts Bot (ID: 470690118559334400) — Discord moderation, welcome/member guard, and passive auto-responder bot built for Discord Privileged Intents compliance, with BDFD equivalents and verification docs.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "deploy:fresh": "node src/deploy-commands.js --fresh",
+    "clear-commands": "node src/deploy-commands.js --clear",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discordjs",
+    "automod",
+    "bdfd",
+    "privileged-intents"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  }
+}
